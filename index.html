@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SanjiNewEra — SNE</title>
+<meta name="description" content="Premium digital store DRIP Client APK Proxy: instant delivery, pembayaran aman, dan support WhatsApp." />
+<meta property="og:title" content="SanjiNewEra — BUSZ MART Digital Key Store" />
+<meta property="og:description" content="Premium digital store DRIP Client APK Proxy: instant delivery, pembayaran aman, dan support WhatsApp." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://files.catbox.moe/ynxxxr.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://files.catbox.moe/ynxxxr.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg: rgb(10,7,5);
+  --cream: rgb(242,235,223);
+  --muted: rgb(166,156,143);
+  --amber: rgb(230,177,74);
+  --amber-dim: rgba(230,177,74,.10);
+  --glass: rgba(242,235,223,.05);
+  --line: rgba(242,235,223,.11);
+  --radius: 22px;
+  --shadow: 0 20px 50px -28px rgba(0,0,0,.85);
+  --glow: 0 0 0 1px rgba(230,177,74,.28), 0 10px 34px -12px rgba(230,177,74,.42);
+}
+html{scroll-behavior:smooth}
+body{
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(1100px 620px at 78% -12%, rgba(94,64,32,.42), transparent 62%),
+    radial-gradient(760px 520px at 6% 12%, rgba(70,45,25,.36), transparent 65%);
+  background-attachment:fixed;
+  color:var(--cream);
+  font-family:"Inter",system-ui,sans-serif;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+h1,h2,h3{letter-spacing:-.02em}
+.wrap{max-width:1200px;margin:0 auto}
+section{padding:0 16px}
+.glass{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);box-shadow:var(--shadow);border-radius:var(--radius)}
+.glass-strong{background:linear-gradient(145deg, rgba(242,235,223,.09), rgba(242,235,223,.035));border:1px solid var(--line);backdrop-filter:blur(26px) saturate(150%);-webkit-backdrop-filter:blur(26px) saturate(150%);box-shadow:var(--shadow);border-radius:26px}
+.lift{transition:transform .5s cubic-bezier(.22,1,.36,1),border-color .5s ease,box-shadow .5s ease}
+.lift:hover{transform:translateY(-6px);border-color:rgba(230,177,74,.32);box-shadow:var(--glow)}
+.btn{display:inline-block;border:0;cursor:pointer;font-family:inherit;font-weight:900;font-size:11px;letter-spacing:.16em;padding:15px 24px;border-radius:18px;background:var(--amber);color:rgb(32,22,8);box-shadow:var(--glow);transition:transform .3s ease}
+.btn:hover{transform:translateY(-3px)}
+.btn-ghost{background:var(--glass);border:1px solid var(--line);color:var(--cream);box-shadow:var(--shadow);text-align:center}
+.kicker{font-size:10px;font-weight:600;letter-spacing:.24em;color:var(--amber)}
+.h2{margin-top:8px;font-size:clamp(22px,5vw,30px);font-weight:900}
+.muted{color:var(--muted)}
+.amber{color:var(--amber);text-shadow:0 0 28px rgba(230,177,74,.35)}
+.dot{width:6px;height:6px;border-radius:99px;display:inline-block}
+.stars{color:var(--amber);letter-spacing:2px;font-size:12px}
+
+/* header */
+header{position:fixed;inset:16px 12px auto;z-index:50}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;border-radius:20px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{width:36px;height:36px;flex:0 0 auto;display:grid;place-items:center;border-radius:14px;border:1px solid var(--line);background:var(--amber-dim);color:var(--amber);font-weight:900;font-size:14px}
+.brand b{display:block;font-size:13px;font-weight:900;letter-spacing:.18em}
+.brand span{display:block;font-size:10px;letter-spacing:.24em;color:var(--muted)}
+.menu{display:none;gap:28px;list-style:none}
+.menu a{font-size:11px;font-weight:600;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.menu a:hover{color:var(--amber)}
+.right{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.pill{display:none;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--glass);font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--muted)}
+.online{background:rgb(74,222,128);box-shadow:0 0 10px 2px rgba(74,222,128,.45)}
+.wa-top{display:none;padding:10px 16px;font-size:11px}
+.burger{width:36px;height:36px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);background:var(--glass);color:var(--cream);cursor:pointer;font-size:16px}
+
+/* sidebar */
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:opacity .5s}
+.scrim.open{opacity:1;pointer-events:auto}
+aside{position:fixed;top:0;right:0;bottom:0;z-index:61;width:78%;max-width:320px;padding:24px;display:flex;flex-direction:column;gap:24px;border-radius:26px 0 0 26px;transform:translateX(100%);transition:transform .5s cubic-bezier(.22,1,.36,1)}
+aside.open{transform:translateX(0)}
+aside ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+aside ul a{display:block;padding:12px;border-radius:14px;border:1px solid transparent;font-size:12px;font-weight:600;letter-spacing:.18em;transition:all .3s}
+aside ul a:hover{border-color:var(--line);background:var(--glass);color:var(--amber)}
+.side-foot{margin-top:auto;display:flex;flex-direction:column;gap:12px}
+
+/* hero */
+.hero{padding-top:112px}
+.hero-grid{display:grid;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;border:1px solid rgba(230,177,74,.25);background:var(--amber-dim);font-size:10px;font-weight:600;letter-spacing:.22em;color:var(--amber)}
+h1{margin-top:20px;font-size:clamp(34px,9vw,60px);font-weight:900;line-height:1.03}
+.lead{margin-top:20px;max-width:560px;font-size:15px;line-height:1.7;color:var(--muted)}
+.trust{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.trust li{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border-radius:14px;font-size:10px;font-weight:600;letter-spacing:.14em}
+.cta{margin-top:32px;display:flex;flex-direction:column;gap:12px}
+.card-pad{padding:18px}
+.poster{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.mini{margin-top:16px;display:flex;align-items:center;gap:12px}
+.mini img{width:44px;height:44px;flex:0 0 auto;border-radius:14px;border:1px solid var(--line);object-fit:cover}
+.mini b{font-size:12px;font-weight:900;letter-spacing:.12em}
+
+/* generic */
+.pt{padding-top:80px}
+.grid{display:grid;gap:12px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border-radius:14px;font-size:11px;font-weight:600}
+.price{font-size:clamp(20px,5vw,26px);font-weight:900}
+.plan{position:relative;display:flex;flex-direction:column;padding:18px}
+.plan .tag{position:absolute;top:-10px;left:16px;padding:4px 10px;border-radius:99px;background:var(--amber);color:rgb(32,22,8);font-size:9px;font-weight:900;letter-spacing:.14em}
+.plan h3{font-size:11px;font-weight:900;letter-spacing:.1em;line-height:1.4}
+.plan .btn{margin-top:18px;width:100%;padding:13px 10px;border-radius:14px}
+.rev p{font-size:14px;line-height:1.7}
+.avatar{width:40px;height:40px;flex:0 0 auto;display:grid;place-items:center;border-radius:99px;border:1px solid rgba(230,177,74,.25);background:var(--amber-dim);color:var(--amber);font-size:11px;font-weight:900}
+.verified{padding:2px 6px;border-radius:99px;border:1px solid rgba(74,222,128,.3);background:rgba(74,222,128,.1);color:rgb(134,239,172);font-size:9px;font-weight:600;letter-spacing:.1em}
+.ico{width:44px;height:44px;display:grid;place-items:center;border-radius:16px;border:1px solid rgba(230,177,74,.25);background:var(--amber-dim);font-size:18px}
+.list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.list li{display:flex;gap:8px;font-size:11px;font-weight:600;letter-spacing:.1em}
+.list li::before{content:"";margin-top:6px;width:6px;height:6px;flex:0 0 auto;border-radius:99px;background:var(--amber)}
+footer{padding:80px 16px 96px}
+.foot{display:flex;flex-direction:column;gap:20px;padding:24px}
+.foot ul{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none}
+.foot a{font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--muted)}
+.foot a:hover{color:var(--amber)}
+.copy{margin-top:20px;text-align:center;font-size:10px;letter-spacing:.14em;color:var(--muted)}
+
+/* floating wa */
+.fab{position:fixed;right:16px;bottom:16px;z-index:40;width:52px;height:52px;display:grid;place-items:center;border-radius:18px;background:var(--amber);color:rgb(32,22,8);animation:pulse 2.8s ease-out infinite;transition:transform .3s}
+.fab:hover{transform:translateY(-4px)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(230,177,74,.30)}50%{box-shadow:0 0 0 12px rgba(230,177,74,0)}}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:70;display:none;align-items:flex-end;justify-content:center;padding:12px}
+.modal.open{display:flex}
+.modal-scrim{position:absolute;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(4px)}
+.modal-card{position:relative;width:100%;max-width:420px;padding:24px;animation:rise .6s cubic-bezier(.22,1,.36,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.x{position:absolute;top:14px;right:14px;width:32px;height:32px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);background:var(--glass);color:var(--muted);cursor:pointer}
+.sum{margin-top:20px;padding:16px;border-radius:18px;border:1px solid var(--line);background:var(--glass);display:flex;flex-direction:column;gap:10px;font-size:12px}
+.sum div{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.steps{margin-top:20px;list-style:none;display:flex;flex-direction:column;gap:8px}
+.steps li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--glass);opacity:.5;transition:all .7s}
+.steps li.on{opacity:1;border-color:rgba(230,177,74,.25);background:rgba(230,177,74,.08)}
+.steps b{font-size:11px;font-weight:700;letter-spacing:.16em}
+.step-n{width:24px;height:24px;flex:0 0 auto;display:grid;place-items:center;border-radius:99px;border:1px solid var(--line);color:var(--muted);font-size:10px;font-weight:700;transition:all .5s}
+.steps li.done .step-n{background:var(--amber);border-color:var(--amber);color:rgb(32,22,8)}
+.modal .btn{margin-top:22px;width:100%;text-align:center}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.reveal.vis{opacity:1;transform:none}
+
+@media (min-width:640px){
+  .pill{display:inline-flex}
+  .wa-top{display:inline-block}
+  .cta{flex-direction:row}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .foot{flex-direction:row;align-items:center;justify-content:space-between}
+  .fab{width:56px;height:56px}
+  .modal{align-items:center}
+}
+@media (min-width:1024px){
+  .menu{display:flex}
+  .burger{display:none}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .two{grid-template-columns:1fr 1fr}
+  .feat{grid-template-columns:.85fr 1.15fr;align-items:center}
+  .grid-4{grid-template-columns:repeat(4,1fr);gap:16px}
+  .poster{aspect-ratio:16/12}
+}
+@media (max-width:1023px){.grid-4{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms !important;transition-duration:.01ms !important}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="glass-strong wrap">
+    <a class="brand" href="#home">
+      <span class="brand-mark">SNE</span>
+      <span>
+        <b>SNE</b>
+        <span>SANJINEWERA STORE</span>
+      </span>
+    </a>
+    <ul class="menu">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#products">PRODUCTS</a></li>
+      <li><a href="#reviews">REVIEWS</a></li>
+      <li><a href="#reseller">RESELLER</a></li>
+      <li><a href="#support">SUPPORT</a></li>
+    </ul>
+    <div class="right">
+      <span class="pill"><i class="dot online"></i> STORE ONLINE</span>
+      <a class="btn wa-top" target="_blank" rel="noreferrer" href="https://wa.me/6283896539967?text=Halo%20CS%20SanjiNewEra%2C%20gw%20mau%20beli%20key.">WHATSAPP</a>
+      <button class="burger" id="burger" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<aside class="glass-strong" id="sidebar">
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <b style="font-size:12px;letter-spacing:.2em">MENU</b>
+    <button class="burger" id="closeSide" aria-label="Close menu">✕</button>
+  </div>
+  <ul>
+    <li><a href="#home">HOME</a></li>
+    <li><a href="#products">PRODUCTS</a></li>
+    <li><a href="#reviews">REVIEWS</a></li>
+    <li><a href="#reseller">RESELLER</a></li>
+    <li><a href="#support">SUPPORT</a></li>
+  </ul>
+  <div class="side-foot">
+    <span style="font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--muted)"><i class="dot online"></i> STORE ONLINE</span>
+    <a class="btn" style="text-align:center" target="_blank" rel="noreferrer" href="https://wa.me/6283896539967?text=Halo%20CS%20SanjiNewEra%2C%20saya%20ingin%20bertanya%20tentang%20produk.">WHATSAPP</a>
+  </div>
+</aside>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i class="dot" style="background:var(--amber)"></i> FAST DIGITAL STORE</span>
+        <h1>DIGITAL ACCESS.<br /><span class="amber">INSTANT DELIVERY.</span></h1>
+        <p class="lead">Premium digital products dengan proses order cepat, pembayaran aman, dan customer support melalui WhatsApp.</p>
+        <ul class="trust">
+          <li class="glass">⚡ INSTANT DELIVERY</li>
+          <li class="glass">🔒 SECURE PAYMENT</li>
+          <li class="glass">⭐ TRUSTED CUSTOMERS</li>
+        </ul>
+        <div class="cta">
+          <button class="btn" data-buy="7d">BUY NOW →</button>
+          <a class="btn btn-ghost" href="#reseller">JOIN RESELLER VIP</a>
+        </div>
+      </div>
+      <div class="glass-strong card-pad reveal">
+        <img class="poster" src="https://files.catbox.moe/ynxxxr.jpg" alt="Poster DRIP Client APK Proxy" loading="lazy" />
+        <div class="mini">
+          <img src="https://files.catbox.moe/xhs35b.jpg" alt="Logo DRIP Client" loading="lazy" />
+          <div>
+            <b>DRIP CLIENT APK PROXY</b>
+            <div style="margin-top:4px;font-size:10px;color:var(--muted)"><span class="stars">★★★★★</span> 4.9/5</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="pt" id="products">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">FEATURED PRODUCT</p>
+        <h2 class="h2">DRIP CLIENT APK PROXY</h2>
+      </div>
+      <div class="glass-strong reveal feat" style="margin-top:24px;padding:22px;display:grid;gap:24px">
+        <img src="https://files.catbox.moe/ynxxxr.jpg" alt="Cover DRIP Client APK Proxy" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px" />
+        <div>
+          <div class="mini" style="margin:0">
+            <img src="https://files.catbox.moe/xhs35b.jpg" alt="Logo DRIP Client APK Proxy" loading="lazy" style="width:48px;height:48px" />
+            <h3 style="font-size:18px;font-weight:900">DRIP CLIENT APK PROXY</h3>
+          </div>
+          <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px">
+            <span class="chip glass"><span class="stars">★★★★★</span> 4.9/5</span>
+            <span class="chip glass" style="color:rgb(134,239,172)"><i class="dot online"></i> IN STOCK</span>
+          </div>
+          <p class="lead" style="margin-top:16px">Premium DRIP Client APK Proxy dengan pilihan durasi fleksibel.</p>
+          <button class="btn" style="margin-top:22px" data-buy="7d">BUY NOW →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">PRODUCT PRICING</p>
+        <h2 class="h2">PILIH DURASI KAMU</h2>
+      </div>
+      <div class="grid grid-4" style="margin-top:26px" id="plans"></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS PREVIEW -->
+  <section class="pt">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">REVIEWS</p>
+        <h2 class="h2">TRUSTED BY CUSTOMERS</h2>
+      </div>
+      <div class="grid grid-3" style="margin-top:26px">
+        <div class="glass lift rev reveal" style="padding:18px"><p>“gokill anyink gw baru kelar tf , key langsung dikirim.”</p><p style="margin-top:12px;font-size:11px;font-weight:600;color:var(--muted)">zikxiter <span class="stars">★★★★★</span></p></div>
+        <div class="glass lift rev reveal" style="padding:18px"><p>“Harga murah banget geloo.”</p><p style="margin-top:12px;font-size:11px;font-weight:600;color:var(--muted)">Raka Plerr <span class="stars">★★★★★</span></p></div>
+        <div class="glass lift rev reveal" style="padding:18px"><p>“smoga jaya trs bang sanji.”</p><p style="margin-top:12px;font-size:11px;font-weight:600;color:var(--muted)">rrq*evos*ambatukam <span class="stars">★★★★</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="pt">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">TRUST</p>
+        <h2 class="h2">WHY SANJINEWERA?</h2>
+      </div>
+      <div class="grid grid-3" style="margin-top:26px">
+        <div class="glass lift reveal" style="padding:20px"><span class="ico">⚡</span><h3 style="margin-top:16px;font-size:12px;font-weight:900;letter-spacing:.14em">INSTANT DELIVERY</h3><p class="lead" style="margin-top:8px">Proses order cepat setelah pembayaran dikonfirmasi.</p></div>
+        <div class="glass lift reveal" style="padding:20px"><span class="ico">🕐</span><h3 style="margin-top:16px;font-size:12px;font-weight:900;letter-spacing:.14em">24/7 SUPPORT</h3><p class="lead" style="margin-top:8px">Customer support melalui WhatsApp.</p></div>
+        <div class="glass lift reveal" style="padding:20px"><span class="ico">🔒</span><h3 style="margin-top:16px;font-size:12px;font-weight:900;letter-spacing:.14em">SECURE PAYMENT</h3><p class="lead" style="margin-top:8px">Pembayaran diproses melalui alur checkout yang aman.</p></div>
+      </div>
+      <p style="margin-top:24px;text-align:center;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--muted)">TRUSTED BY MANY CUSTOMERS</p>
+    </div>
+  </section>
+
+  <!-- RESELLER -->
+  <section class="pt" id="reseller">
+    <div class="wrap glass-strong reveal" style="padding:26px">
+      <p class="kicker">RESELLER VIP</p>
+      <h2 class="h2">RESELLER DRIP CLIENT VIP</h2>
+      <p class="lead" style="margin-top:8px">Dapatkan diskon eksklusif untuk semua produk!</p>
+
+      <div class="grid two" style="margin-top:28px;gap:20px">
+        <div>
+          <h3 style="font-size:11px;font-weight:900;letter-spacing:.2em;color:var(--amber)">KEUNTUNGAN BERGABUNG</h3>
+          <div class="grid" style="margin-top:16px">
+            <div class="glass" style="padding:16px"><b style="font-size:11px;letter-spacing:.12em">DISKON 50% OTOMATIS</b><p class="lead" style="margin-top:6px">Semua Produk</p></div>
+            <div class="glass" style="padding:16px"><b style="font-size:11px;letter-spacing:.12em">HARGA RESELLER LANGSUNG TERPOTONG</b><p class="lead" style="margin-top:6px">Harga reseller langsung terpotong saat checkout.</p></div>
+            <div class="glass" style="padding:16px"><b style="font-size:11px;letter-spacing:.12em">KODE RESELLER UNIK</b><p class="lead" style="margin-top:6px">Kode identitas reseller sebagai tanda keanggotaan VIP.</p></div>
+            <div class="glass" style="padding:16px"><b style="font-size:11px;letter-spacing:.12em">BADGE VIP</b><p class="lead" style="margin-top:6px">Di profil &amp; leaderboard.</p></div>
+          </div>
+        </div>
+
+        <div class="grid" style="gap:20px;align-content:start">
+          <div class="glass" style="padding:22px;text-align:center">
+            <p style="font-size:10px;font-weight:600;letter-spacing:.24em;color:var(--muted)">BIAYA KEANGGOTAAN</p>
+            <p style="margin-top:8px;font-size:12px;font-weight:900;letter-spacing:.18em">RESELLER VIP</p>
+            <p class="amber" style="margin-top:12px;font-size:clamp(34px,9vw,46px);font-weight:900">Rp 50.000</p>
+            <p style="margin-top:8px;font-size:11px;color:var(--muted)">Bayar sekali • Diskon 50% berlaku selamanya</p>
+          </div>
+          <div class="glass" style="padding:22px">
+            <h3 style="font-size:11px;font-weight:900;letter-spacing:.2em;color:var(--amber)">FASILITAS RESELLER VIP</h3>
+            <ul class="list" style="margin-top:14px">
+              <li>WEBSITE KHUSUS RESELLER</li>
+              <li>DIBIMBING SAMPAI PAHAM</li>
+              <li>HARGA KEY LEBIH MURAH</li>
+              <li>AKSES RESELLER PERMANEN</li>
+              <li>BISA JUAL KEY ATAU DIGUNAKAN SENDIRI</li>
+            </ul>
+          </div>
+          <a class="btn" style="text-align:center" target="_blank" rel="noreferrer" href="https://wa.me/6283896539967?text=Halo%20CS%20SanjiNewEra%2C%20saya%20ingin%20JOIN%20RESELLER%20VIP%20Rp50.000.">JOIN RESELLER VIP SEKARANG!</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL REVIEWS -->
+  <section class="pt" id="reviews">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">REVIEWS</p>
+        <h2 class="h2">CUSTOMER REVIEWS</h2>
+      </div>
+      <div class="grid grid-3" style="margin-top:26px" id="reviewList"></div>
+    </div>
+  </section>
+
+  <!-- CHANNEL -->
+  <section class="pt" id="support">
+    <div class="wrap glass-strong reveal" style="padding:24px;display:grid;gap:16px;align-items:center">
+      <div>
+        <h3 style="font-size:14px;font-weight:900;letter-spacing:.14em">JOIN OUR WHATSAPP CHANNEL</h3>
+        <p class="lead" style="margin-top:8px">Dapatkan update produk, promo, harga terbaru, dan informasi store.</p>
+      </div>
+      <a class="btn" style="text-align:center;justify-self:start" target="_blank" rel="noreferrer" href="https://whatsapp.com/channel/0029VbCqAsoJP20yxIjwhV1i">JOIN CHANNEL →</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap glass foot">
+    <div>
+      <p style="font-size:14px;font-weight:900;letter-spacing:.2em">BUSZ MART</p>
+      <p style="margin-top:4px;font-size:11px;letter-spacing:.14em;color:var(--muted)">SanjiNewEra Digital Store</p>
+    </div>
+    <ul>
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#products">PRODUCTS</a></li>
+      <li><a href="#reviews">REVIEWS</a></li>
+      <li><a href="#reseller">RESELLER</a></li>
+      <li><a href="#support">SUPPORT</a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 SanjiNewEra. All Rights Reserved.</p>
+</footer>
+
+<a class="fab" target="_blank" rel="noreferrer" aria-label="Chat WhatsApp" href="https://wa.me/6283896539967?text=Halo%20CS%20SanjiNewEra%2C%20saya%20ingin%20order%20produk."><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.2 17L2 22l5.2-1.2A11 11 0 1 0 20.5 3.5Zm-3 12.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a9.6 9.6 0 0 1-3.6-2.3 9.3 9.3 0 0 1-2-3c-.2-.6-.2-1.2 0-1.7.1-.3.5-.8.8-1 .2-.2.5-.2.7-.2h.5c.2 0 .3.1.4.4l.7 1.6c.1.2 0 .4-.1.5l-.4.5c-.1.2-.2.3 0 .6.4.7 1 1.3 1.7 1.7.3.2.5.2.7 0l.6-.6c.2-.2.4-.2.6-.1l1.5.8c.3.1.4.3.4.5-.1.3-.2.7-.4 1Z"/></svg></a>
+
+<!-- ORDER MODAL -->
+<div class="modal" id="modal" aria-modal="true" role="dialog">
+  <div class="modal-scrim" data-close></div>
+  <div class="modal-card glass-strong">
+    <button class="x" data-close aria-label="Close order">✕</button>
+    <p class="kicker">ORDER SUMMARY</p>
+    <h3 id="mName" style="margin-top:8px;padding-right:32px;font-size:18px;font-weight:900"></h3>
+    <p style="margin-top:4px;font-size:12px;color:var(--muted)">DRIP CLIENT APK PROXY</p>
+    <div class="sum">
+      <div><span class="muted">Durasi</span><b id="mDur"></b></div>
+      <div><span class="muted">Harga</span><b class="amber" id="mPrice" style="font-size:16px"></b></div>
+      <div><span class="muted">Status</span><b style="color:rgb(134,239,172)"><i class="dot online"></i> IN STOCK</b></div>
+    </div>
+    <ol class="steps" id="steps">
+      <li><span class="step-n">1</span><b>SELECT PRODUCT</b></li>
+      <li><span class="step-n">2</span><b>ORDER</b></li>
+      <li><span class="step-n">3</span><b>PAYMENT</b></li>
+      <li><span class="step-n">4</span><b>DELIVERY</b></li>
+    </ol>
+    <a class="btn" id="mWa" target="_blank" rel="noreferrer" href="#">ORDER VIA WHATSAPP →</a>
+  </div>
+</div>
+
+<script>
+const WA = "6283896539967";
+const PRODUCT = "DRIP CLIENT APK PROXY";
+const PLANS = [
+  { id:"1d", name:"DRIP PROXY 1 DAYS", duration:"1 Days", price:"Rp 10.000" },
+  { id:"3d", name:"DRIP PROXY 3 DAYS", duration:"3 Days", price:"Rp 20.000" },
+  { id:"7d", name:"DRIP PROXY 7 DAYS", duration:"7 Days", price:"Rp 45.000", badge:"RECOMMENDED" },
+  { id:"30d", name:"DRIP PROXY 30 DAYS", duration:"30 Days", price:"Rp 100.000" }
+];
+const REVIEWS = [
+  { name:"zikxiter", initials:"ZX", text:"gokill anyink gw baru kelar tf , key langsung dikirim.", product:"DRIP PROXY 7 DAYS" },
+  { name:"Raka Plerr", initials:"RP", text:"Harga murah banget geloo.", product:"DRIP PROXY 1 DAYS" },
+  { name:"rrq*evos*ambatukam", initials:"REA", text:"smoga jaya trs bang sanji.", product:"DRIP PROXY 30 DAYS" }
+];
+
+/* render plans */
+document.getElementById("plans").innerHTML = PLANS.map(p => `
+  <div class="glass lift plan reveal" ${p.badge ? 'style="border-color:rgba(230,177,74,.3)"' : ""}>
+    ${p.badge ? `<span class="tag">${p.badge}</span>` : ""}
+    <h3>${p.name}</h3>
+    <p class="price amber" style="margin-top:12px">${p.price}</p>
+    <p style="margin-top:4px;font-size:10px;letter-spacing:.14em;color:var(--muted)">DURASI ${p.duration.toUpperCase()}</p>
+    <button class="btn" data-buy="${p.id}">BUY NOW</button>
+  </div>`).join("");
+
+/* render reviews */
+document.getElementById("reviewList").innerHTML = REVIEWS.map(r => `
+  <div class="glass lift reveal" style="padding:20px">
+    <div style="display:flex;align-items:center;gap:12px;min-width:0">
+      <span class="avatar">${r.initials}</span>
+      <div style="min-width:0">
+        <p style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700">${r.name} <span class="verified">VERIFIED</span></p>
+        <p class="stars" style="margin-top:4px">★★★★★</p>
+      </div>
+    </div>
+    <p style="margin-top:16px;font-size:14px;line-height:1.7">“${r.text}”</p>
+    <p style="margin-top:12px;font-size:10px;font-weight:600;letter-spacing:.14em;color:var(--muted)">${r.product}</p>
+  </div>`).join("");
+
+/* sidebar */
+const sidebar = document.getElementById("sidebar");
+const scrim = document.getElementById("scrim");
+const setSide = (open) => {
+  sidebar.classList.toggle("open", open);
+  scrim.classList.toggle("open", open);
+  document.body.style.overflow = open ? "hidden" : "";
+};
+document.getElementById("burger").onclick = () => setSide(true);
+document.getElementById("closeSide").onclick = () => setSide(false);
+scrim.onclick = () => setSide(false);
+sidebar.querySelectorAll("a[href^='#']").forEach(a => a.addEventListener("click", () => setSide(false)));
+
+/* order modal */
+const modal = document.getElementById("modal");
+const stepEls = [...document.querySelectorAll("#steps li")];
+let timers = [];
+function openModal(id){
+  const plan = PLANS.find(p => p.id === id) || PLANS[2];
+  document.getElementById("mName").textContent = plan.name;
+  document.getElementById("mDur").textContent = plan.duration;
+  document.getElementById("mPrice").textContent = plan.price;
+  const msg = `Halo CS SanjiNewEra, saya ingin order ${plan.name} (${PRODUCT}) durasi ${plan.duration} harga ${plan.price}.`;
+  document.getElementById("mWa").href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+  modal.classList.add("open");
+  document.body.style.overflow = "hidden";
+  timers.forEach(clearTimeout); timers = [];
+  stepEls.forEach(el => el.classList.remove("on","done"));
+  stepEls.forEach((el, i) => {
+    timers.push(setTimeout(() => {
+      el.classList.add("on");
+      if (i > 0) stepEls[i-1].classList.add("done");
+      if (i === stepEls.length - 1) timers.push(setTimeout(() => el.classList.add("done"), 420));
+    }, 160 + i * 380));
+  });
+}
+function closeModal(){
+  modal.classList.remove("open");
+  document.body.style.overflow = "";
+  timers.forEach(clearTimeout); timers = [];
+}
+document.addEventListener("click", (e) => {
+  const buy = e.target.closest("[data-buy]");
+  if (buy) { openModal(buy.dataset.buy); return; }
+  if (e.target.closest("[data-close]")) closeModal();
+});
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+/* scroll reveal */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("vis"); io.unobserve(en.target); } });
+}, { threshold:.12, rootMargin:"0px 0px -8% 0px" });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
